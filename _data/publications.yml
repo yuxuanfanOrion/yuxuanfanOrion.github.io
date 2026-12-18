@@ -2,6 +2,13 @@
 # Within each group: published venues by recency, preprints last.
 
 # ── First author ──
+- title: "MetaRubric: Learning to Reward for Rubric-Based Reinforcement Learning"
+  authors: '<b>Yuxuan Fan</b>, Jaehong Yoon'
+  venue: "ICLR 2027"
+  paper_url: "https://arxiv.org/abs/2610.02824"
+  code_url: "https://github.com/metarubric/metarubric"
+  project_url: "https://metarubric.github.io/"
+
 - title: "PhoenixNest-Video: Evidence-Grounded Multimodal Agent Framework for Automated Video Interview Assessment"
   authors: '<b>Yuxuan Fan</b>, Miaojun Huang, Haimei Zhang, Jingshen Wu, Hao Liu'
   venue: "EMNLP 2026"
